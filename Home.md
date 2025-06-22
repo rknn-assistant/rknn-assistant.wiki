@@ -8,4 +8,5 @@ The rknn-assistant will hopefully be a fully offline virtual assistant which run
 
 ## Pipeline design
 The first steps is getting a fully operational offline speach pipeline up and running. The proposed design can be seen below.
+TODO; Create diagram and make editable using https://github.com/jgraph/drawio-github?tab=readme-ov-file
 
